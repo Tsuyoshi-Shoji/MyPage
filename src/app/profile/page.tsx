@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import type { SVGProps } from "react";
+import { Camera, Target, Tent, Utensils } from "lucide-react";
 import { DetailPage, DetailSection, ImagePlaceholder } from "@/components/layout/DetailPage";
 import { skillGroups, values } from "@/data/portfolio";
 import { pageMetadata } from "@/lib/metadata";
@@ -8,6 +11,23 @@ export const metadata: Metadata = pageMetadata(
   "Profile | 庄司剛",
   "札幌を拠点に活動するフリーランスソフトウェアエンジニア、庄司剛のプロフィール。開発経験、技術、仕事で大切にしている考え方を紹介します。",
 );
+
+function SoccerIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" {...props}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="m12 7-3.5 2.5 1.3 4.1h4.4l1.3-4.1L12 7ZM12 3v4M3.5 9.5l5 0M5.5 19l4.3-5.4M18.5 19l-4.3-5.4M20.5 9.5l-5 0" />
+    </svg>
+  );
+}
+
+const interests = [
+  { title: "CAMP", description: "自然の中でリフレッシュし、新しい視点を得る。", icon: Tent },
+  { title: "COOKING", description: "食を通じて、日常に豊かさをつくる。", icon: Utensils },
+  { title: "DARTS", description: "集中力と継続力を養う趣味。", icon: Target },
+  { title: "PHOTOGRAPHY", description: "日常や旅先の風景を写真に残す。", icon: Camera },
+  { title: "SOCCER", description: "体力維持とチームで戦う楽しさ。", icon: SoccerIcon },
+];
 
 export default function ProfilePage() {
   return (
@@ -51,13 +71,30 @@ export default function ProfilePage() {
               <p className="micro-label">0{index + 1}</p>
               <h3>{value.title}</h3>
               <p>{value.description}</p>
-              <ImagePlaceholder label="準備中..." />
+              <Image
+                className="value-grid__image"
+                src={value.image}
+                alt=""
+                width={724}
+                height={241}
+                sizes="(max-width: 759px) 88vw, 28vw"
+              />
             </article>
           ))}
         </div>
       </DetailSection>
       <DetailSection number="04" title="INTERESTS">
-        <p className="detail-muted">仕事以外の活動や興味については、公開準備中です。</p>
+        <ul className="interests-list">
+          {interests.map(({ title, description, icon: Icon }) => (
+            <li key={title}>
+              <Icon className="interests-list__icon" aria-hidden="true" strokeWidth={1.5} />
+              <div>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
       </DetailSection>
     </DetailPage>
   );

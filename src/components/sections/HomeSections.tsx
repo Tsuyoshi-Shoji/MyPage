@@ -237,9 +237,9 @@ export function WorksSection() {
             <span className="micro-label">準備中...</span>
           </div>
           <div className="works-copy">
-            <p className="micro-label">PUBLIC WORKS</p>
+            <p className="micro-label">PERSONAL / SELECTED WORKS</p>
             <h2 id="works-title">Selected Works</h2>
-            <p>公開可能な制作物と画像は準備中です。</p>
+            <p>個人制作やWeb制作など、制作物を紹介します。</p>
             <Link className="text-link" href="/works">VIEW WORKS</Link>
           </div>
         </div>
