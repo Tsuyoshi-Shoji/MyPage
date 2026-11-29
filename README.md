@@ -39,7 +39,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 - `/profile`: profile, skills, career, project experience, and values.
 - `/career`: timeline, work experience, technology, and values.
-- `/works`: selected works and professional project experience.
+- `/works`: selected works, including personal projects.
 - `/contact`: contact methods, consultation information, and workflow.
 
 Images are placeholders. Unconfirmed work details and contact addresses are marked as pending; no placeholder external URLs are active. Shared career, skills, values, navigation, and contact content lives in `src/data/portfolio.ts`.

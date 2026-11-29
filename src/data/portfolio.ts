@@ -39,17 +39,17 @@ export const careerTimeline = [
   {
     period: "2014",
     role: "大学入学",
-    description: "札幌の大学に入学。情報工学を専攻し、プログラミングの基礎を学ぶ。この頃からものづくりやテクノロジーに強い関心を持つ。",
+    description: "北海学園大学に入学。経営学部経営学科に入学。エンジニアとは全く無縁の環境下で学びを深める。",
   },
   {
     period: "2018",
     role: "大学卒業",
-    description: "大学を卒業。新卒でソフトウェア開発の会社に入社し、テストエンジニアとしてキャリアをスタート。",
+    description: "大学を卒業。新卒で建築系の営業に就くも9カ月で退職し、キャリアチェンジを決意。",
   },
   {
     period: "2019 - 2021",
     role: "開発エンジニアへ",
-    description: "テスト業務で得た知見を活かし、モバイルアプリの開発エンジニアに。Android（Java）を中心に、iOSやバックエンドの開発も経験。",
+    description: "テスト業務で得た知見を活かし、モバイルアプリの開発エンジニアに。Android（Java）を中心に、iOSやAutomotive、バックエンドの開発も経験。",
   },
   {
     period: "2021 - 2023",
@@ -97,9 +97,9 @@ export const skillGroups = [
 ];
 
 export const values = [
-  { title: "THINK DEEPLY", description: "表面的な解決ではなく、目的と課題を整理し、本質的な問いから考える。" },
-  { title: "BUILD TOGETHER", description: "一人ではなく、チームで。対話を重ねながら、より大きな価値を生み出す。" },
-  { title: "CONTINUE EXPLORING", description: "技術・デザイン・ビジネスなど、新しい領域にも挑戦し続ける。" },
+  { title: "THINK DEEPLY", description: "表面的な解決ではなく、目的と課題を整理し、本質的な問いから考える。", image: "/images/decorative/think-deeply.webp" },
+  { title: "BUILD TOGETHER", description: "一人ではなく、チームで。対話を重ねながら、より大きな価値を生み出す。", image: "/images/decorative/build-together.webp" },
+  { title: "CONTINUE EXPLORING", description: "技術・デザイン・ビジネスなど、新しい領域にも挑戦し続ける。", image: "/images/decorative/continue-exploring.webp" },
 ];
 
 export const contactOptions = [
